@@ -35,10 +35,9 @@ KLEIN — лёгкий настольный макрос для Windows, кот�
 
 ## Покупка
 
+- Официальный лот на FunPay: [KLEIN — макрос с триггером для Blade Ball · 199 ₽](https://funpay.com/lots/offer?id=84321875)
 - Получение файла и ключа — через бота в Telegram: [t.me/Kleinhvh](https://t.me/Kleinhvh)
 - Поддержка — **@oftencom**
-
-> Примечание: ленты маркетплейсов (Playerok, FunPay) ограничивают публикацию софта — доступнее всего прямая продажа через Telegram.
 
 ## Релизы
 
