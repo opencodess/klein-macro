@@ -33,10 +33,12 @@ KLEIN — лёгкий настольный макрос для Windows, кот�
 
 Поддержка и вопросы: **@oftencom**
 
-## Покупка на маркетплейсах
+## Покупка
 
-- [Playerok — KLEIN (199 ₽)](https://playerok.com/products/5639e265c950-klein----umnyy-makros-dlya-igr-avto-kliker-trigger-spid-kliker-x2-x3)
-- FunPay — скоро
+- Получение файла и ключа — через бота в Telegram: [t.me/Kleinhvh](https://t.me/Kleinhvh)
+- Поддержка — **@oftencom**
+
+> Примечание: ленты маркетплейсов (Playerok, FunPay) ограничивают публикацию софта — доступнее всего прямая продажа через Telegram.
 
 ## Релизы
 
