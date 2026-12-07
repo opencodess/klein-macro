@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://tytvvv6-source.github.io/klein-macro/sitemap.xml
