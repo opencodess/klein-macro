@@ -2,7 +2,7 @@
 
 **Авто-кликер · Триггер по цвету · Спам-кликер · 5 профилей · Лицензия через Telegram**
 
-![KLEIN MACRO](assets/shot-1.png)
+![KLEIN MACRO](assets/screen-1.jpg)
 
 ---
 
@@ -19,11 +19,11 @@
 
 | Главное окно | Настройки |
 |---|---|
-| ![Главное окно](assets/shot-1.png) | ![Настройки](assets/shot-2.png) |
+| ![Главное окно](assets/screen-1.jpg) | ![Настройки](assets/screen-2.jpg) |
 
 | Запуск / активация | Профили |
 |---|---|
-| ![Активация](assets/shot-3.png) | ![Профили](assets/shot-4.png) |
+| ![Активация](assets/screen-3.jpg) | ![Профили](assets/screen-4.jpg) |
 
 ## Системные требования
 
