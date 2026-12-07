@@ -2,6 +2,12 @@
 
 **Авто-кликер · Триггер по цвету · Спам-кликер · 5 профилей · Лицензия через Telegram**
 
+[![Release](https://img.shields.io/github/v/release/tytvvv6-source/klein-macro?label=%D0%B2%D0%B5%D1%80%D1%81%D0%B8%D1%8F&color=2ea44f)](https://github.com/tytvvv6-source/klein-macro/releases/latest)
+[![Windows](https://img.shields.io/badge/Windows-7%20%7C%2010%20%7C%2011-0078D6?logo=windows&logoColor=white)](#)
+[![License](https://img.shields.io/badge/%D0%BB%D0%B8%D1%86%D0%B5%D0%BD%D0%B7%D0%B8%D1%8F-Telegram-26A5E4?logo=telegram&logoColor=white)](https://t.me/KleinCode_bot)
+[![Site](https://img.shields.io/badge/%D1%81%D0%B0%D0%B9%D1%82-klein--macro-2ea44f)](https://tytvvv6-source.github.io/klein-macro/)
+
+
 ![KLEIN MACRO](assets/screen-1.jpg)
 
 ---
