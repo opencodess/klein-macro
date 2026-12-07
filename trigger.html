@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Триггер по цвету в макросе: настройка за 5 минут — KLEIN MACRO</title>
+<meta name="description" content="Как настроить триггер по цвету в макросе KLEIN: цвет цели, допуск, зона скана, порог, горячие клавиши. Типичные ошибки и короткая шпаргалка.">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://tytvvv6-source.github.io/klein-macro/trigger.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="KLEIN MACRO">
+<meta property="og:url" content="https://tytvvv6-source.github.io/klein-macro/trigger.html">
+<meta property="og:title" content="Триггер по цвету в макросе: настройка за 5 минут">
+<meta property="og:description" content="Цвет цели, допуск, зона скана, порог, клавиши. Типичные ошибки и шпаргалка.">
+<meta property="og:image" content="https://tytvvv6-source.github.io/klein-macro/assets/shot-2.png">
+<link rel="icon" type="image/png" href="assets/star.png">
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"TechArticle",
+  "headline":"Триггер по цвету в макросе: настройка за 5 минут",
+  "description":"Пошаговая настройка триггера по цвету: цвет цели, допуск, зона скана, порог, горячие клавиши.",
+  "author":{"@type":"Organization","name":"KLEIN MACRO","url":"https://tytvvv6-source.github.io/klein-macro/"},
+  "publisher":{"@type":"Organization","name":"KLEIN MACRO"},
+  "mainEntityOfPage":{"@type":"WebPage","@id":"https://tytvvv6-source.github.io/klein-macro/trigger.html"},
+  "image":"https://tytvvv6-source.github.io/klein-macro/assets/shot-2.png",
+  "datePublished":"2026-12-07",
+  "inLanguage":"ru"
+}
+</script>
+<style>
+  :root{--bg:#07070b;--panel:#0e0e15;--line:rgba(255,255,255,.07);--line-2:rgba(255,255,255,.13);
+    --text:#eceef4;--dim:#8f93a6;--dim-2:#63667a;--accent:#7dd3fc}
+  *{margin:0;padding:0;box-sizing:border-box}
+  body{background:var(--bg);color:var(--text);font-family:'Inter','Segoe UI',system-ui,sans-serif;
+    font-size:16px;line-height:1.72;-webkit-font-smoothing:antialiased}
+  body::before{content:'';position:fixed;inset:0;pointer-events:none;z-index:0;
+    background:radial-gradient(900px 480px at 50% -8%,rgba(125,211,252,.10),transparent 70%)}
+  a{color:var(--accent);text-decoration:none}
+  a:hover{text-decoration:underline}
+  .nav{position:sticky;top:0;z-index:50;background:rgba(7,7,11,.82);backdrop-filter:blur(18px);
+    border-bottom:1px solid var(--line)}
+  .nav-in{max-width:760px;margin:0 auto;padding:0 22px;height:58px;display:flex;align-items:center;gap:10px}
+  .nav-in img{width:24px;height:24px}
+  .nav-in span{font-weight:700;font-size:.9rem;letter-spacing:.02em}
+  .nav-in a.back{margin-left:auto;font-size:.83rem;color:var(--dim)}
+  .nav-in a.back:hover{color:var(--text);text-decoration:none}
+  .wrap{max-width:760px;margin:0 auto;padding:0 22px 90px;position:relative;z-index:1}
+  header.top{padding:52px 0 30px;border-bottom:1px solid var(--line);margin-bottom:36px}
+  .kicker{font-size:.74rem;font-weight:600;letter-spacing:.14em;text-transform:uppercase;
+    color:var(--accent);opacity:.85;margin-bottom:14px}
+  h1{font-size:clamp(1.8rem,4.6vw,2.6rem);font-weight:700;letter-spacing:-.03em;line-height:1.14}
+  .meta{margin-top:16px;font-size:.85rem;color:var(--dim-2)}
+  article p{margin:0 0 20px;color:#d5d9e4;font-size:1.02rem}
+  article h2{margin:38px 0 14px;font-size:1.24rem;font-weight:650;letter-spacing:-.015em;
+    padding-left:14px;border-left:3px solid var(--accent);line-height:1.3}
+  article ul{margin:0 0 22px;padding-left:0;list-style:none}
+  article li{position:relative;padding-left:20px;margin-bottom:8px;color:#d5d9e4;font-size:1rem}
+  article li::before{content:'';position:absolute;left:4px;top:.72em;width:5px;height:5px;
+    border-radius:50%;background:var(--accent);opacity:.75}
+  figure{margin:30px 0;border-radius:12px;overflow:hidden;border:1px solid var(--line);background:#0a0a11}
+  figure img{display:block;width:100%}
+  figcaption{padding:10px 14px;font-size:.8rem;color:var(--dim-2);border-top:1px solid var(--line)}
+  .cta{margin-top:48px;padding:28px;border-radius:16px;text-align:center;
+    background:linear-gradient(180deg,rgba(125,211,252,.07),rgba(125,211,252,.015));
+    border:1px solid rgba(125,211,252,.14)}
+  .cta p{color:var(--dim);margin-bottom:16px;font-size:.95rem}
+  .btn{display:inline-block;padding:11px 22px;border-radius:10px;background:#fff;color:#0a0a0f;
+    font-weight:600;font-size:.9rem}
+  .btn:hover{opacity:.9;text-decoration:none}
+  footer{margin-top:56px;border-top:1px solid var(--line);padding-top:24px;
+    font-size:.83rem;color:var(--dim-2);display:flex;flex-wrap:wrap;gap:14px;justify-content:space-between}
+  footer a{color:var(--dim)}
+</style>
+</head>
+<body>
+<nav class="nav"><div class="nav-in">
+  <img src="assets/star.png" alt="KLEIN"><span>KLEIN MACRO</span>
+  <a class="back" href="./">← на главную</a>
+</div></nav>
+<div class="wrap">
+<header class="top">
+  <div class="kicker">Гайд</div>
+  <h1>Триггер по цвету в макросе: настройка за 5 минут</h1>
+  <div class="meta">KLEIN MACRO · 7 декабря 2026</div>
+</header>
+<article>
+<p>Проблема, с которой все приходят: персонаж на экране появляется и исчезает за доли секунды, а рука не успевает. Жмёшь в пустоту, ловишь промах, теряешь серию. Триггер решает именно это — он смотрит на экран вместо тебя.</p>
+<p>Ниже — как настроить его за пять минут, без магии и без подгонки на глаз.</p>
+<h2 id="что-вообще-делает-триггер">Что вообще делает триггер</h2>
+<p>Триггер не «видит» персонажа. Он смотрит в маленькую область экрана — зону скана — и проверяет, есть ли там пиксели нужного цвета. Появились — клик. Пропали — ждём.</p>
+<p>Звучит примитивно, но работает быстро: проверка идёт сотни раз в секунду, быстрее любой реакции человека.</p>
+<h2 id="шаг-1-включить-триггер">Шаг 1. Включить триггер</h2>
+<p>Открываете вкладку «Триггер» и включаете его. Без включения остальные настройки ничего не делают — это первая и самая частая ошибка.</p>
+<h2 id="шаг-2-выбрать-цвет-цели">Шаг 2. Выбрать цвет цели</h2>
+<figure>
+  <img src="assets/shot-2.png" alt="Вкладка Триггер в KLEIN MACRO: горячие клавиши, цвет цели, зона скана" loading="lazy">
+  <figcaption>Вкладка «Триггер» — здесь задаются цвет цели, зона скана и клавиши.</figcaption>
+</figure>
+
+<p>Нажимаете пипетку и кликаете по персонажу в игре. Не по фону, не по краю, а по самому характерному участку.</p>
+<p>Важно: берите цвет, который больше нигде в зоне не встречается. Если берёте траву — триггер будет срабатывать на траву. Если берёте цвет плаща персонажа — будет ловить плащ.</p>
+<p>Рядом есть допуск. Это «разброс»: насколько цвет может отличаться от выбранного и всё ещё считаться целью. Ставите мало — триггер ловит только идеально точный оттенок и промахивается на засветах. Ставите много — начинает цеплять посторонние предметы.</p>
+<p>Ориентир: начинайте с допуска около 40–50 и убавляйте, если ловит лишнее.</p>
+<h2 id="шаг-3-подогнать-зону-скана">Шаг 3. Подогнать зону скана</h2>
+<p>Зона скана — прямоугольник или круг, где смотрит триггер. Задача: оставить в зоне только то место, где реально появляется цель.</p>
+<p>Если зона на весь экран — триггер будет кликать по каждому совпадению цвета в интерфейсе, на кнопках, в чате. Если зона слишком маленькая — промахивается, потому что цель успевает выйти за неё.</p>
+<p>Практическое правило: зона должна быть чуть больше амплитуды движения цели. Не «на глаз по центру», а именно там, где она бывает.</p>
+<h2 id="шаг-4-проверить-порог">Шаг 4. Проверить порог</h2>
+<p>Порог — сколько пикселей нужного цвета должно быть в зоне, чтобы это считалось появлением цели. Один случайный пиксель — не цель. Половина зоны — точно цель.</p>
+<p>Настройка вручную: смотрите на индикатор заполнения в тесте. Когда цель на экране — запоминаете значение, когда нет — тоже. Порог ставьте между ними, ближе к нижнему.</p>
+<h2 id="шаг-5-назначить-клавишу">Шаг 5. Назначить клавишу</h2>
+<p>Ставите горячую клавишу включения и клавишу, по которой идёт клик. Клавиши не должны совпадать с игровыми — иначе будете включать триггер вместо прыжка.</p>
+<h2 id="частые-ошибки">Частые ошибки</h2>
+<p>Взяли цвет фона. Самая частая. Проверка простая: выключите игру или уберите персонажа — индикатор не должен заполняться.</p>
+<p>Зона на весь экран. Триггер начинает срабатывать на интерфейс и чужие объекты. Сужайте.</p>
+<p>Слишком высокий порог. Триггер «видит» цель, но не бьёт. Понижайте.</p>
+<p>Слишком низкий порог. Дабл-клики и ложные срабатывания. Поднимайте.</p>
+<p>Допуск выставлен на максимум «чтобы наверняка». Тогда подходит любой оттенок, и триггер бьёт по всему подряд.</p>
+<h2 id="как-проверить-что-всё-работает">Как проверить, что всё работает</h2>
+<p>Есть два способа. Первый — встроенный тест реакции: он показывает, попадает ли триггер по цели. Второй — обычная игра: включите триггер и посмотрите на индикатор заполнения, пока персонаж в зоне.</p>
+<p>Если индикатор заполняется, а клика нет — проблема в пороге. Если кликает, когда цели нет — в цвете или зоне.</p>
+<h2 id="короткая-шпаргалка">Короткая шпаргалка</h2>
+<ul><li>Цвет — по персонажу, не по фону</li><li>Допуск — 40–50, убавлять при ложных</li><li>Зона — чуть больше амплитуды движения</li><li>Порог — между «пусто» и «цель», ближе к низу</li><li>Клавиши — не игровые</li></ul>
+<p>Настройка триггера — это не «выставить и забыть», а три-четыре итерации: посмотрел, подкрутил, проверил. Зато потом он работает и на серии, и на одиночные цели.</p>
+<p>Если нужен разбор под вашу игру — пишите в Telegram-канал, выложу подходящие настройки.</p></article>
+
+<div class="cta">
+  <p>KLEIN MACRO — авто-кликер, триггер по цвету и спам-кликер для Windows.</p>
+  <a class="btn" href="./">Посмотреть возможности</a>
+</div>
+
+<footer>
+  <span>© 2026 KLEIN MACRO</span>
+  <span>
+    <a href="https://github.com/tytvvv6-source/klein-macro">GitHub</a> ·
+    <a href="https://t.me/Kleinhvh">Telegram</a> ·
+    <a href="https://gist.github.com/tytvvv6-source/17fec877867a3709e4d5b60439271873">Gist</a>
+  </span>
+</footer>
+</div>
+</body>
+</html>
